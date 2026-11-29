@@ -7,6 +7,9 @@ const PRIVACY_POLICY_TOOLTIP =
 const COOKIE_POLICY_TOOLTIP =
   "We use essential cookies to keep you signed in and remember your preferences, like your theme. No third-party tracking cookies are used.";
 
+const TERMS_OF_SERVICE_TOOLTIP =
+  "By using JobPortal you agree to provide accurate profile and job information, respect other users, and not post misleading or fraudulent listings.";
+
 const Footer = () => {
   return (
     <footer className="relative bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white overflow-hidden">
@@ -157,10 +160,15 @@ const Footer = () => {
                   <span className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300 -inset-2"></span>
                 </a>
               </Tooltip>
-              <a className="group relative hover:text-white transition-colors duration-300">
-                <span className="relative z-10">Terms of Service</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+              <Tooltip content={TERMS_OF_SERVICE_TOOLTIP}>
+                <a
+                  tabIndex={0}
+                  className="group relative cursor-help hover:text-white focus:text-white focus:outline-none transition-colors duration-300"
+                >
+                  <span className="relative z-10">Terms of Service</span>
+                  <span className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300 -inset-2"></span>
+                </a>
+              </Tooltip>
               <Tooltip content={COOKIE_POLICY_TOOLTIP}>
                 <a
                   tabIndex={0}
