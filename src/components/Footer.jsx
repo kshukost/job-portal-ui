@@ -7,6 +7,9 @@ const PRIVACY_POLICY_TOOLTIP =
 const COOKIE_POLICY_TOOLTIP =
   "We use essential cookies to keep you signed in and remember your preferences, like your theme. No third-party tracking cookies are used.";
 
+const CONTACT_US_TOOLTIP =
+  "Have a question or feedback? Reach out to our team through the contact form and we'll get back to you as soon as possible.";
+
 const TERMS_OF_SERVICE_TOOLTIP =
   "By using JobPortal you agree to provide accurate profile and job information, respect other users, and not post misleading or fraudulent listings.";
 
@@ -178,13 +181,15 @@ const Footer = () => {
                   <span className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300 -inset-2"></span>
                 </a>
               </Tooltip>
-              <Link
-                to="/contact"
-                className="group relative hover:text-white transition-colors duration-300"
-              >
-                <span className="relative z-10">Contact Us</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </Link>
+              <Tooltip content={CONTACT_US_TOOLTIP}>
+                <Link
+                  to="/contact"
+                  className="group relative hover:text-white focus:text-white focus:outline-none transition-colors duration-300"
+                >
+                  <span className="relative z-10">Contact Us</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                </Link>
+              </Tooltip>
             </div>
             <div className="text-center md:text-right">
               <div className="text-gray-400 text-sm mb-2">
